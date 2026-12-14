@@ -1,0 +1,194 @@
+{
+  "meta": {
+    "title": "Dr. Swati Patil | Assistant Professor",
+    "description": "Teaching, research and publications of Dr. Swati Patil.",
+    "footer": "Built with Next.js"
+  },
+  "theme": {
+    "primary": "#460c44",
+    "accent": "#f50a87",
+    "background": "light",
+    "font": "modern",
+    "layout": "centered",
+    "rounded": true,
+    "effect3d": "globe",
+    "spline": ""
+  },
+  "profile": {
+    "name": "Dr. Swati Patil",
+    "role": "Assistant Professor, HoD, AI and AIML department Department",
+    "institution": "G H Raisoni College of Engineering and Management, Jalgaon",
+    "tagline": "Well-versed in numerous programming languages including HTML, C, C++, Java, Python, MySQL, Linux\n\nExpertise: AI tools, Machine Learning Algorithms, Deep Learning",
+    "photo": "",
+    "email": "swati.patil@raisoni.net",
+    "phone": "8788874590",
+    "location": "G H Raisoni College of Engineering and Management, Jalgaon",
+    "ctaText": "Get in touch",
+    "ctaLink": "#contact",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "summary",
+      "type": "text",
+      "title": "Summary",
+      "visible": true,
+      "body": "Well-versed in numerous programming languages including HTML, C, C++, Java, Python, MySQL, Linux.",
+      "items": []
+    },
+    {
+      "id": "skills",
+      "type": "tags",
+      "title": "Skill Highlights",
+      "visible": true,
+      "body": "",
+      "items": [
+        "Strong decision maker",
+        "Complex problem solver",
+        "Creative design",
+        "Innovative",
+        "Service-focused"
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Assistant Professor",
+          "subtitle": "CSE department, G H Raisoni Institute of Engineering and Business Management, Jalgaon",
+          "period": "2013 - till date",
+          "description": ""
+        },
+        {
+          "title": "Lecturer",
+          "subtitle": "Business Management, Jalgaon",
+          "period": "2007 - 2013",
+          "description": ""
+        },
+        {
+          "title": "Teaching Experience",
+          "subtitle": "MCA department, G H Raisoni Institute of Engineering and Business Management, Jalgaon",
+          "period": "2007 - 2013",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Ph.D.",
+          "subtitle": "Master of Engineering",
+          "period": "2024",
+          "description": ""
+        },
+        {
+          "title": "Master of Computer Applications",
+          "subtitle": "",
+          "period": "2007",
+          "description": ""
+        },
+        {
+          "title": "Bachelor of Engineering, Computer Engineering",
+          "subtitle": "",
+          "period": "2001",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "funding",
+      "type": "text",
+      "title": "Funding Received",
+      "visible": true,
+      "body": "Vice Chancellor Research Promotion Scheme, KBCNMU, Jalgaon",
+      "items": []
+    },
+    {
+      "id": "publications",
+      "type": "list",
+      "title": "Publications",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Patil, S., Komati, and T.B. (2022). Designing a novel neural network model for the classification of music genre.",
+          "subtitle": "Xplore, No. 1, pp. 327-333. https://doi.org/10.118280/ac270127",
+          "year": "2022",
+          "link": ""
+        },
+        {
+          "title": "Patent: Swati A. Patil, Dr. Thirupathi Rao. 2022. SYSTEM AND METHOD FOR CLASSIFICATION OF MUSIC GENRE USING NEURAL NETWORK MODEL.",
+          "subtitle": "202241040722. ipindia.",
+          "year": "2022",
+          "link": ""
+        },
+        {
+          "title": "Patil, S.A., Pradeep, G., & Komati, T.R. Numerical mathematical model for the classification of music and rhythmic genre using deep neural network.",
+          "subtitle": "J. Big Data 10, 108 (2023). https://doi.org/10.1186/s40537-023-00799-9.",
+          "year": "2023",
+          "link": ""
+        },
+        {
+          "title": "Swati A. Patil, K. Thirupathi Rao. (2020). Validating the Genre using Distinct Features and Deep Neural for Marathi Songs.",
+          "subtitle": "International Journal of Advanced Science and Technology, 29(8s), 3995 - 3997.",
+          "year": "2020",
+          "link": ""
+        },
+        {
+          "title": "Madhav V. Kale and Swati A. Patil. Text Hiding In Multimedia By Using Feature Analysis.",
+          "subtitle": "Voice Scrambling.",
+          "year": "",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "languages",
+      "type": "tags",
+      "title": "Languages",
+      "visible": true,
+      "body": "",
+      "items": [
+        "Marathi",
+        "Hindi",
+        "English"
+      ]
+    },
+    {
+      "id": "hobbies",
+      "type": "tags",
+      "title": "Hobbies",
+      "visible": true,
+      "body": "",
+      "items": [
+        "Singing"
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "visible": true,
+      "body": "Address: G H Raisoni College of Engineering and Management, Jalgaon",
+      "items": []
+    }
+  ]
+}
